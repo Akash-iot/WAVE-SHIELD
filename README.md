@@ -1,23 +1,23 @@
-# 🌊 WAVESHIELD – ESP8266 Wi-Fi Security Monitoring Tool
+# 📡 WAVESHIELD ))) ESP8266 Wi-Fi Security Monitoring Tool
 
-**WAVESHIELD** is an ESP8266-based Wi-Fi security monitoring project developed using a NodeMCU ESP8266 board, a 0.96-inch OLED display, and two nRF24L01 modules.
+**WAVESHIELD** is an ESP8266-based wireless security monitoring project developed using a NodeMCU ESP8266, a 0.96-inch OLED display, and two nRF24L01 modules.
 
-The project provides a compact interface for observing nearby Wi-Fi networks, monitoring selected network signal strength, identifying deauthentication and disassociation frame activity, and checking nRF24L01 module communication.
+The project provides a compact interface for observing nearby Wi-Fi networks, monitoring wireless signal strength, identifying deauthentication and disassociation frame activity, and checking nRF24L01 module communication.
 
 It features an animated startup screen and a button-controlled menu system for accessing different monitoring functions.
 
-## 🎯 Project Objectives
+## 〰️ Project Objectives
 
-- Develop a portable Wi-Fi monitoring tool using ESP8266.
-- Display nearby wireless network information.
-- Observe deauthentication and disassociation frame activity.
-- Monitor Wi-Fi signal strength in real time.
-- Display monitoring information through an OLED interface.
-- Check communication with connected nRF24L01 modules.
+- 📡 Develop a portable wireless monitoring tool using ESP8266.
+- 📶 Display nearby Wi-Fi network information.
+- 🔍 Observe deauthentication and disassociation frame activity.
+- 📊 Monitor Wi-Fi signal strength.
+- 🖥️ Display monitoring information through an OLED interface.
+- ⚡ Check communication with connected nRF24L01 modules.
 
-## ✨ Features
+## 📡 Features
 
-### 1. Wi-Fi Scanner
+### 01. 📶 Wi-Fi Scanner
 - Scans nearby Wi-Fi networks.
 - Displays network SSID.
 - Shows signal strength (RSSI).
@@ -25,38 +25,38 @@ It features an animated startup screen and a button-controlled menu system for a
 - Shows the network BSSID/MAC address.
 - Allows navigation through detected networks.
 
-### 2. Passive Deauthentication Detector
-- Allows manual Wi-Fi channel selection from 1 to 13.
+### 02. ))) Passive Deauthentication Detector
+- Manual Wi-Fi channel selection from 1 to 13.
 - Uses ESP8266 promiscuous mode for passive frame observation.
 - Counts observed deauthentication frames.
 - Counts observed disassociation frames.
 - Tracks management-frame activity.
 - Displays activity levels as LOW, MEDIUM, or HIGH.
-- Shows a scrolling activity graph based on observations during 250 ms intervals.
+- Provides a scrolling activity graph based on observations during 250 ms intervals.
 
-**Note:** This is an experimental frame-activity monitor. It does not independently confirm an attack, identify an attacker, or attribute the observed frames to a specific device.
+*Note: This is an experimental frame-activity monitor. It does not independently confirm an attack or identify the device responsible.*
 
-### 3. Wi-Fi Signal Monitor
+### 03. 📊 Wi-Fi Signal Monitor
 - Allows selection of a detected Wi-Fi network.
 - Repeatedly scans for the selected network.
-- Displays live RSSI values in dBm.
+- Displays signal strength in dBm.
 - Displays the current Wi-Fi channel.
 - Plots signal-strength readings using a scrolling graph.
 
-### 4. nRF24L01 Module Checker
+### 04. 📡 nRF24L01 Module Checker
 - Checks communication with two connected nRF24L01 modules.
-- Displays the status of each module.
-- Shows whether the module initialization succeeds.
+- Displays the initialization status of each module.
+- Shows whether module initialization succeeds.
 
-### 5. System Information
-Displays project and developer information:
+### 05. ⚙️ System Information
+Displays:
 - Project name: WAVESHIELD
 - Developer: AKASH M
 - Cybersecurity Enthusiast
 - IoT Security Researcher
 
-### 6. Animated OLED Interface
-- Animated wave introduction.
+### 06. 🌊 Animated OLED Interface
+- Animated radio-wave introduction.
 - Shield drawing animation.
 - WAVESHIELD title animation.
 - Startup loading animation.
@@ -75,7 +75,7 @@ Displays project and developer information:
 
 ## 🔌 Pin Connections
 
-### OLED Display – SSD1306
+### 🖥️ OLED Display – SSD1306
 
 | OLED Pin | NodeMCU Pin | GPIO |
 |---|---|---|
@@ -84,9 +84,9 @@ Displays project and developer information:
 | SDA | D2 | GPIO4 |
 | SCL | D1 | GPIO5 |
 
-OLED I2C address: `0x3C`
+I2C Address: `0x3C`
 
-### Push Buttons
+### 🎮 Push Buttons
 
 | Button | NodeMCU Pin | GPIO |
 |---|---|---|
@@ -94,7 +94,7 @@ OLED I2C address: `0x3C`
 | DOWN | D3 | GPIO0 |
 | SELECT | D4 | GPIO2 |
 
-### nRF24L01 Module Connections
+### 📡 nRF24L01 Connections
 
 Both modules use the ESP8266 hardware SPI interface.
 
@@ -109,7 +109,7 @@ Both modules use the ESP8266 hardware SPI interface.
 | VCC | 3.3V |
 | GND | GND |
 
-**Hardware note:** GPIO1 and GPIO3 are UART pins, so using them for chip-select can interfere with serial communication and uploading firmware. Both nRF modules also share the CE pin. Verify the wiring and power requirements before operating the hardware.
+**Hardware note:** GPIO1 and GPIO3 are UART pins and may interfere with serial communication and firmware uploading. Both nRF modules share the CE pin in this implementation. Verify the wiring and power requirements before operating the hardware.
 
 ## 💻 Software Requirements
 
@@ -124,9 +124,9 @@ Both modules use the ESP8266 hardware SPI interface.
 
 ## ⚙️ Installation and Setup
 
-1. Install the Arduino IDE.
+1. Install Arduino IDE.
 2. Install the ESP8266 board package.
-3. Select the NodeMCU 1.0 (ESP-12E Module) board.
+3. Select NodeMCU 1.0 (ESP-12E Module).
 4. Install the required libraries.
 5. Connect the OLED display, buttons, and nRF24L01 modules.
 6. Open the WAVESHIELD `.ino` source file.
@@ -134,7 +134,7 @@ Both modules use the ESP8266 hardware SPI interface.
 8. Compile and upload the firmware.
 9. Restart the NodeMCU to launch WAVESHIELD.
 
-## 📦 Generating the Firmware BIN File
+## 📦 Generating Firmware BIN File
 
 To generate a firmware `.bin` file for web-based flashing:
 
@@ -154,21 +154,23 @@ WAVESHIELD operates through a menu-driven interface displayed on the OLED screen
 
 After startup, the ESP8266 runs an animated introduction and initializes the display and SPI interface. The user can navigate between the available functions using three push buttons.
 
-The Wi-Fi scanner and signal monitor use ESP8266 Wi-Fi scanning functions. The passive deauthentication detector uses promiscuous mode to observe wireless frame activity on a manually selected channel. The nRF24L01 checker initializes each connected module and displays its communication status.
+The Wi-Fi scanner and signal monitor use ESP8266 Wi-Fi scanning functions. The passive deauthentication detector uses promiscuous mode to observe wireless frame activity on a manually selected channel.
 
-The collected information is presented through text, counters, and graphical representations on the OLED display.
+The nRF24L01 checker initializes each connected module and displays its communication status.
+
+All monitoring information is presented through text, counters, and graphical representations on the OLED display.
 
 ## ⚠️ Technical Notes and Limitations
 
-- The deauthentication detector uses an ESP8266 SDK-specific promiscuous callback buffer layout. Its packet parsing must be validated against the installed ESP8266 Arduino core version.
+- The deauthentication detector uses an ESP8266 SDK-specific promiscuous callback buffer layout. Packet parsing must be validated against the installed ESP8266 Arduino core version.
 - Promiscuous monitoring and normal Wi-Fi scanning are separate operating modes.
 - Wi-Fi scanning is not continuous packet monitoring.
 - Signal readings depend on scan results and environmental conditions.
 - The nRF24L01 checker verifies module initialization; it does not perform a complete wireless communication or range test.
 - GPIO1 and GPIO3 are UART pins and may cause hardware or upload conflicts.
-- The two nRF24L01 modules share the same CE connection in this implementation.
+- The two nRF24L01 modules share the same CE connection.
 
-## 🔮 Future Improvements
+## 🚀 Future Improvements
 
 - Improve packet parsing compatibility across ESP8266 core versions.
 - Add more detailed wireless activity analysis.
@@ -181,20 +183,20 @@ The collected information is presented through text, counters, and graphical rep
 
 **AKASH M**
 
-Cybersecurity Enthusiast | IoT Security Researcher
+📡 Cybersecurity Enthusiast | IoT Security Researcher
 
-Interests:
-- Cybersecurity
-- Wi-Fi Security
-- Network Monitoring
+**Areas of Interest**
+- Wireless Security
+- Wi-Fi Monitoring
+- Network Security
 - IoT Security
 - Embedded Systems
 
-GitHub: Akash-iot
+🔗 GitHub: Akash-iot
 
-LinkedIn: Akash M
+🔗 LinkedIn: Akash M
 
-Medium: Akash M
+🔗 Medium: Akash M
 
 ## ⚖️ Disclaimer
 
@@ -204,4 +206,6 @@ Use the device only on networks and wireless environments where you have permiss
 
 ## ⭐ Acknowledgement
 
-This project was developed as part of an ongoing exploration of embedded systems, wireless networking, and IoT security.
+This project was developed as part of an ongoing exploration of embedded systems, wireless networking, radio-frequency concepts, and IoT security.
+
+**📡 WAVESHIELD ))) — Explore. Monitor. Secure.**
